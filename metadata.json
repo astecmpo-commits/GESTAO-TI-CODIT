@@ -1,0 +1,6 @@
+{
+  "name": "MPO - Gestão de Ativos",
+  "description": "Sistema de gestão de ativos e servidores para o Ministério do Planejamento e Orçamento.",
+  "requestFramePermissions": ["camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
